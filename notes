@@ -1,0 +1,25 @@
+// koi bhi file ko phele hame server pr store krna hoga temp mein
+//  phir uske  baad hame usse upload krnga hoga media server pr(cloudinary) 
+// end meinn us file ko temp mein se delete bhi krna h 
+
+
+
+// just like we use mongoose to coonect with db using connect method
+// we use cloudinary to coneect with cloudinary using. config() method 
+// in connect method we need  cloudname, api key , api secret respectively 
+
+// we need a separate middle to  upload or interact with file like cloudinary or multer
+
+// cloudinary upload -- upload to media server 
+// fileupload-- upload data to the server 
+
+
+// we send tempfile path and folder to cloudinaryfolder is in option in which we have resource type auto 
+
+
+ // we need to create transport  for  using the node mailer 
+ // using transporrter we will send the email 
+ createTransport.sendmail(){
+
+ }
+        
